@@ -4,7 +4,7 @@ go 1.27.1
 
 require (
 	github.com/brokenbots/criteria-adapter-proto v0.7.1-0.20261019051615-3a3aa0c1cb85
-	github.com/brokenbots/criteria-go-adapter-sdk v0.6.0
+	github.com/brokenbots/criteria-go-adapter-sdk v0.7.0
 	google.golang.org/protobuf v1.36.12
 )
 
