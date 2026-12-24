@@ -1,7 +1,7 @@
-github.com/brokenbots/criteria-adapter-proto v0.7.1-0.20261019051615-3a3aa0c1cb85 h1:MZtZXD4YJ80eTs+D3bUGeqsq0SIpvfVYSOuIfPl5rgo=
-github.com/brokenbots/criteria-adapter-proto v0.7.1-0.20261019051615-3a3aa0c1cb85/go.mod h1:uFZSfIEuoEoeYXqp9jPjt3DAFH07rflFsfcWvaMLQVk=
-github.com/brokenbots/criteria-go-adapter-sdk v0.6.0 h1:r6O8WXUkDseONse/p/RtQryelNFE/uAUzJeRfUg8shM=
-github.com/brokenbots/criteria-go-adapter-sdk v0.6.0/go.mod h1:AlsWQSL3wE8s8EKrq0rbyQpIG5dJBYOZ0wB4/5EDWBM=
+github.com/brokenbots/criteria-adapter-proto v0.8.0 h1:8uhlCH5mfTtQ8vSKyOX4/HbEt8K6WANnSmFE7Bd5JAo=
+github.com/brokenbots/criteria-adapter-proto v0.8.0/go.mod h1:uFZSfIEuoEoeYXqp9jPjt3DAFH07rflFsfcWvaMLQVk=
+github.com/brokenbots/criteria-go-adapter-sdk v0.7.0 h1:9EqV22EOMUx0T12OKri1yYHULCeg/yqARfEsiyzs8Io=
+github.com/brokenbots/criteria-go-adapter-sdk v0.7.0/go.mod h1:9f5rIkFeeY9L4jLNMiK0D5RIFwA4peyAAnuA5dT9DEo=
 github.com/bufbuild/protocompile v0.14.1 h1:iA73zAf/fyljNjQKwYzUHD6AD4R8KMasmwa/FBatYVw=
 github.com/bufbuild/protocompile v0.14.1/go.mod h1:ppVdAIhbr2H8asPk6k4pY7t9zB1OU5DoEw9xY/FUi1c=
 github.com/cespare/xxhash/v2 v2.3.0 h1:UL815xU9SqsFlibzuggzjXhog7bL6oX9BbNZnL2UFvs=
