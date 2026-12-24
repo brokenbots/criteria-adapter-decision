@@ -13,8 +13,8 @@ jobs:
     name: Build & test
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-go@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v6
         with:
           go-version-file: go.mod
           cache: true
@@ -32,12 +32,14 @@ jobs:
     name: Vulnerability scan (osv-scanner)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-go@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v6
         with:
           go-version-file: go.mod
           cache: true
       - name: Run osv-scanner (pinned; local parity with `make vuln-scan`)
+        env:
+          GOTOOLCHAIN: auto
         run: make vuln-scan
 
   # Non-blocking dependency-freshness report. Surfaces drift on every PR
@@ -47,8 +49,8 @@ jobs:
     name: Dependency freshness (report-only)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-go@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v6
         with:
           go-version-file: go.mod
           cache: true

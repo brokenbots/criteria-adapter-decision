@@ -83,6 +83,5 @@ bug id and a review date.
 
 | Dependency | Held at | Reason (advisory / bug) | Review by |
 | --- | --- | --- | --- |
-| `github.com/brokenbots/criteria-adapter-proto` | v0.5.3 (v0.6.0 and v0.7.0 available) | ADR-0013 series (Kanboard 199–208) builds the decision adapter against the protocol-v2 wire contract as of the proto v0.5.x line; v0.6.0+ changes the outcome contract, which is out of scope until the series lands. | 2026-11-01 |
 
 On the review date the exception must be cleared or re-justified.

@@ -9,7 +9,7 @@ serves the System One decision-model wire format (`POST /v1/systemone`) exposed 
 ## Status
 
 Each milestone below describes what the adapter does today, as it was built
-(Kanboard 200-206, ADR-0013):
+(Kanboard 200-209, ADR-0013):
 
 - **M1 scaffold (Kanboard 200)**: the repo builds the protocol-v2 adapter
   binary with gRPC sessions wired (`Info`, `OpenSession`, `Execute`) and ships
@@ -38,11 +38,6 @@ Each milestone below describes what the adapter does today, as it was built
   [docs/backends.md](docs/backends.md) document the full contract — backend
   guide included (TypeSafe cloud keys, the Ollama model list). A separate
   criteria-side mention tracks the cross-repo indexing.
-
-Until the series closes (Kanboard 207), the module pins
-[criteria-adapter-proto](https://github.com/brokenbots/criteria-adapter-proto)
-at v0.5.x; see [docs/dependency-policy.md](docs/dependency-policy.md) for the
-dated exception.
 
 
 ## decisionclient
@@ -193,7 +188,10 @@ map, byte-verbatim and keyed by question id; each entry carries its question's
 probabilities}` where the live backend reports the score as a number that can
 land between levels (the legend names the resolved level, as a level-name
 string or a level index → name map) and score `probabilities` may be keyed by
-level index, `noul` = `{noul}`, and nothing else: `confidence` is a finite
+level index, `noul` = `{noul}` where the verdict is the string "yes"/"no"
+or, as the local Ollama backend reports it, a probability-like number in
+[0, 1] (the decode keeps the normalized "yes"/"no" verdict; ≥ 0.5 reads
+"yes"), and nothing else: `confidence` is a finite
 number in [0, 1] for graph-side gating, `probabilities` maps the question's
 known options/levels onto values in [0, 1], and payload fields of other
 question types are rejected) and `steps.<step>.usage` (the backend usage
