@@ -16,7 +16,7 @@ OSV_SCANNER_VERSION     := v2.8.0
 GO_MOD_OUTDATED_VERSION := v0.9.0
 GOMAJOR_VERSION         := v0.15.0
 
-.PHONY: help build test vet tidy manifest-check lint vuln-scan deps-outdated deps-majors
+.PHONY: help build test vet tidy manifest-check vuln-scan deps-outdated deps-majors
 
 help: ## List targets
 	@grep -hE '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | \

@@ -11,9 +11,8 @@ version: 2
 # compromised) release is not ingested immediately. Security updates are exempt
 # from the cooldown by Dependabot's design.
 #
-# The criteria-adapter-proto ignore holds the documented below-latest pin from
-# docs/dependency-policy.md (ADR-0013 series locks the wire contract to the
-# proto v0.5.x line); it lifts on the table's review date.
+# Documented below-latest pins from docs/dependency-policy.md go in an `ignore`
+# constraint here; none are in force.
 
 updates:
   - package-ecosystem: gomod
@@ -22,10 +21,6 @@ updates:
       interval: weekly
     cooldown:
       default-days: 7
-    ignore:
-      - dependency-name: github.com/brokenbots/criteria-adapter-proto
-        versions:
-          - ">= 0.6.0"
     groups:
       minor-and-patch:
         update-types:

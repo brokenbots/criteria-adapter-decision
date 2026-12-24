@@ -119,7 +119,9 @@ Every example in this guide spells out the required keys explicitly
   confidence, probabilities}` (the live backend reports the score as a
   number that can land between levels; the `legend` names the resolved
   level as a level-name string or a level index → name map, and score
-  `probabilities` may be keyed by level index), `noul` = `{noul}`; nothing
+  `probabilities` may be keyed by level index), `noul` = `{noul}` (the verdict the decode accepts is the string `yes`/`no`
+  or a probability-like number in [0, 1] that reads `yes` at 0.5 or above,
+  as the local Ollama backend reports it); nothing
   else. `confidence` is a finite number in [0, 1] and `probabilities` map
   the question's known options/levels onto values in [0, 1] (both required
   for choice/score, rejected for noul); payload fields of other question
